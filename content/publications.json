@@ -1,5 +1,12 @@
 [
   {
+    "title": "GeoFair-RAG for grounded and fair urban mobility recommendation: A public-data benchmark with large language models",
+    "authors": "Zhiyang Chen, Hongwei Jiang, Jiapeng You, and Poly Z.H. Sun.",
+    "venue": "Information Processing & Management (IPM), vol. 64, no. 3, article 105376, 2027.",
+    "year": 2027,
+    "href": "https://doi.org/10.1016/j.ipm.2026.105376"
+  },
+  {
     "title": "Intent Reconstruction and Phase–Action Alignment for Coordinated Multi-Intersection Signal Control",
     "authors": "Xianing Wang, Linjun Lu, Yue Pan, and Poly Z.H. Sun.",
     "venue": "IEEE Internet of Things Journal (IEEE IoT-J), Accepted, 2026.",
