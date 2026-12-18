@@ -1,5 +1,21 @@
 [
   {
+    "title": "What Counts as a Decision? How Proactive Workflows Shape Behavioral Evidence of Driver Intent",
+    "authors": "Xi Zhao, Hongwei Jiang, and Poly Z.H. Sun.",
+    "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2027), Accepted.",
+    "year": 2027,
+    "href": null,
+    "conferenceNumber": 2
+  },
+  {
+    "title": "Reasoning-Structured Videos: A Stratified Diagnostic Suite for Compositional Consistency in World Models",
+    "authors": "Zhongfei Qing, Yifan Wu, Qiuzi Huang, Zhelun Shi, Wenjia Wang, Poly Z.H. Sun, Qianying Liu, Shenqiang Ke, and Ling-Hao Chen.",
+    "venue": "International Conference on Learning Representations (ICLR 2027), Accepted.",
+    "year": 2027,
+    "href": "https://openreview.net/forum?id=kPEEeI2Jo1",
+    "conferenceNumber": 1
+  },
+  {
     "title": "GeoFair-RAG for grounded and fair urban mobility recommendation: A public-data benchmark with large language models",
     "authors": "Zhiyang Chen, Hongwei Jiang, Jiapeng You, and Poly Z.H. Sun.",
     "venue": "Information Processing & Management (IPM), vol. 64, no. 3, article 105376, 2027.",
