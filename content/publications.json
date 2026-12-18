@@ -4,16 +4,14 @@
     "authors": "Xi Zhao, Hongwei Jiang, and Poly Z.H. Sun.",
     "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2027), Accepted.",
     "year": 2027,
-    "href": null,
-    "conferenceNumber": 2
+    "href": null
   },
   {
     "title": "Reasoning-Structured Videos: A Stratified Diagnostic Suite for Compositional Consistency in World Models",
     "authors": "Zhongfei Qing, Yifan Wu, Qiuzi Huang, Zhelun Shi, Wenjia Wang, Poly Z.H. Sun, Qianying Liu, Shenqiang Ke, and Ling-Hao Chen.",
     "venue": "International Conference on Learning Representations (ICLR 2027), Accepted.",
     "year": 2027,
-    "href": "https://openreview.net/forum?id=kPEEeI2Jo1",
-    "conferenceNumber": 1
+    "href": null
   },
   {
     "title": "GeoFair-RAG for grounded and fair urban mobility recommendation: A public-data benchmark with large language models",

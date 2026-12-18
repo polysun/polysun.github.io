@@ -134,12 +134,11 @@ function publicationCategory(publication) {
 
 function publicationMarkup(publication) {
   const title = escapeHTML(publication.title);
-  const label = publication.conferenceNumber ? `[C${escapeHTML(String(publication.conferenceNumber))}] ` : '';
   const titleMarkup = publication.href
     ? `<a href="${escapeHTML(publication.href)}" target="_blank" rel="noreferrer">${title}</a>`
     : title;
   return `<li class="publication-item">
-    <div class="publication-content"><h3>${label}${titleMarkup}</h3><p>${escapeHTML(publication.authors)}</p><p>${escapeHTML(publication.venue)}</p></div>
+    <div class="publication-content"><h3>${titleMarkup}</h3><p>${escapeHTML(publication.authors)}</p><p>${escapeHTML(publication.venue)}</p></div>
     <span class="publication-year">${publication.year || '—'}</span>
   </li>`;
 }
@@ -149,8 +148,7 @@ function renderPublications() {
   const query = searchInput?.value.trim().toLowerCase() ?? '';
   const filtered = publications.filter((publication) => {
     const matchesFilter = activeFilters.size === 0 || activeFilters.has(publicationCategory(publication));
-    const label = publication.conferenceNumber ? `[C${publication.conferenceNumber}]` : '';
-    const searchable = `${label} ${publication.title} ${publication.authors} ${publication.venue} ${publication.year}`.toLowerCase();
+    const searchable = `${publication.title} ${publication.authors} ${publication.venue} ${publication.year}`.toLowerCase();
     return matchesFilter && (!query || searchable.includes(query));
   });
   const visible = expanded || query || activeFilters.size > 0 ? filtered : filtered.slice(0, initialLimit);
@@ -177,7 +175,7 @@ showMore?.addEventListener('click', () => {
   renderPublications();
 });
 
-fetch('content/publications.json?v=20261218')
+fetch('content/publications.json?v=20261218b')
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
